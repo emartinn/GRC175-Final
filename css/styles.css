@@ -1,0 +1,177 @@
+/* CSS Reset */
+body, header, nav, main, footer. img, h1, h2, h3, h4, ul, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Style Rule For Body */
+
+body {
+    background-color: #f0f2eb;
+}
+
+header {
+    display: inline-block;
+    align-items: center;
+}
+
+.main {
+    padding-top: 3%;
+
+}
+
+/* Style Rules For Main */
+
+.content {
+    column-count: 2;
+    column-gap: 50px;
+    column-span: all;
+    column-width: auto;
+    padding: 2%;
+}
+
+#about {
+    padding: 3%;
+    font-size: 1em;
+
+}
+
+h1, h2, h3, h4 {
+    font-family: Karla, sans-serif;
+    font-weight: bold;
+}
+
+p {
+    font-family: Lora, Arial, sans-serif;
+    font-size: 1.3em;
+}
+
+.button {
+    background-color: #fdff41;
+    color: #111518;
+    padding: 10px;
+    font-family: Karla, Arial, sans-serif;
+    font-weight: bold;
+    font-size: 1em;
+}
+
+#title {
+    background-color: #111518;
+    color: #f0f2eb;
+    text-align: center;
+    padding: 1% 2%;
+}
+
+.heading {
+    background-color: #111518;
+    color: #f0f2eb;
+    padding: 1%;
+}
+
+.help {
+    padding: 4%;
+    column-count: 3;
+    column-gap: 60px;
+    column-span: none;
+    column-width: 200px;
+}
+
+.donate {
+    text-align: center;
+}
+
+.donate ul li{
+    display: inline-block;
+    font-size: 1.4em;
+}
+
+/* Style Rules For Img */
+
+img {
+    display: block;
+    width: 250px;
+}
+
+video {
+    display: inline-block;
+    width: 100%;
+    padding-bottom: 5%;
+}
+
+.logo {
+    max-width: 100%;
+    padding: 1%;
+}
+
+#seal {
+    width: 70px;
+    padding: 3%;
+}
+.social {
+    align-items: center;
+    background-color: #f0f2eb;
+}
+
+.social img{
+    display: inline-block;
+    width: 30px;
+    padding: 30px 20px;
+}
+
+.photo {
+    width: 70%;
+    padding: 2%;
+}
+
+/* Style Rules For Nav */
+
+nav {
+    background-color: #fdff41;
+}
+
+nav ul {
+    text-align: center;
+    list-style-type: none;
+}
+
+nav li{
+    display: inline-block;
+    text-align: center;
+    font-size: 1.7em;
+    font-family: Karla, Arial, sans-serif;
+    font-weight: bold;
+    border-right: 1px solid #111518;
+}
+
+nav li a{
+    display: inline-block;
+    text-decoration: none;
+    color: #111518;
+    padding: 0.8em;
+}
+
+nav li a:hover{
+    font-weight: bolder;
+    background-color: #303610;
+    color: #edebf2;
+}
+
+/* Style Rules for Footer */
+footer {
+    background-color: #80949a;
+    color: #111518;
+    padding-top: 1%;
+    text-align: center;
+}
+
+.seal {
+    display: block;
+    margin: auto;
+    width: 150px;
+    padding-left: 2%;
+}
+
+footer a {
+    color: #fdff41;
+}
